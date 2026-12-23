@@ -9,7 +9,7 @@ Final-year Software Engineering student at the University of Canberra (GPA 5.95 
 - **Crew Hangouts**: a private planning app my friend group uses, with server-side access rules and free push and email notifications.
 - **[Ukraine War Updates](https://github.com/RackerRacker/ukraine-war-updates)**: a Windows and macOS app that brings news feeds and live public data into one set of maps, with a sourced daily briefing written by the Claude API.
 - **Home lab**: an Ubuntu server running my apps in Docker, including a sandboxed AI agent, reached over Tailscale.
-- **[S.C.O.O.B.Y](https://github.com/RackerRacker/Magpie-Discord-Bot)**: a Discord bot with Claude-powered chat and live Minecraft server monitoring.
+- **[Magpie](https://github.com/RackerRacker/Magpie-Discord-Bot)**: a modular Discord bot with music, a daily weather and news brief, free game alerts, a quote book and game night voting.
 
 ### How I work
 Agent-first with Claude Code: clear briefs, work split into parallel sessions, tests run by the agents, and every change reviewed by me before it ships.
